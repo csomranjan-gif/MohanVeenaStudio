@@ -1,0 +1,1 @@
+Use RFBuilder or GitHub Actions. See chat instructions. Workflow file: .github/workflows/build-apk.yml
